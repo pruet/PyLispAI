@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pylisp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "import os, pathlib, runpy, sys; pr = os.environ.get('PLUGIN_ROOT'); root = pathlib.Path(pr).resolve().parents[2] if pr else pathlib.Path.cwd(); sys.path.insert(0, str(root)); runpy.run_path(str(root / 'mcp_server.py'), run_name='__main__')"
+      ]
+    }
+  }
+}

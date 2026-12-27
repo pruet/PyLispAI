@@ -1,0 +1,5 @@
+{
+  "name": "pylisp",
+  "version": "0.1.0",
+  "description": "Sandboxed Lisp / S-expression plan evaluator MCP server for composable tool pipelines."
+}
